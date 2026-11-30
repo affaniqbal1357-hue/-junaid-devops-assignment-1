@@ -121,3 +121,47 @@ sudo gives admin power to one command only, so mistakes do less damage, and its 
 
 ### Part 3
 
+### Task 1
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git config user.name "Junaid Farooq"
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git config user.email "junaidfarooqghouri@gmail.com"
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git config user.name
+Junaid Farooq
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git config user.email
+junaidfarooqghouri@gmail.com
+
+### Task 2
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ echo "# DevOps Assignment 1" > README.md
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ printf '*.log\ntmp/\n.env\n' > .gitignore
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ touch server.log .env
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ mkdir -p tmp && touch tmp/test.txt
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git status
+On branch main
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.gitignore
+	README.md
+	answers.md
+	screenshots/
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git add README.md .gitignore answers.md
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git commit -m "Set up repository and add Part 1 answers"
+[main (root-commit) 8be3dbf] Set up repository and add Part 1 answers
+ 3 files changed, 51 insertions(+)
+ create mode 100644 .gitignore
+ create mode 100644 README.md
+ create mode 100644 answers.md
+
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git add answers.md screenshots
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git commit -m "Add Part 2 Linux answers and screenshots"
+[main 9a1acac] Add Part 2 Linux answers and screenshots
+ 3 files changed, 76 insertions(+)
+ create mode 100644 screenshots/Part2task4.png
+ create mode 100644 screenshots/part2task2.png
