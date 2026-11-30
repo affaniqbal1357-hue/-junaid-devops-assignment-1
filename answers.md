@@ -44,4 +44,80 @@ Blameless review after an outage: Continual learning, because the team improves 
 Small daily releases: Flow, because work moves quickly to users in small batches
 
 
+### Part 2
+
+### Task 1
+junaid@junaid-Latitude-E5470:~$ mkdir -p ~/assignment/linux/data/reports ~/assignment/linux/data/archive
+junaid@junaid-Latitude-E5470:~$ ls -R ~/assignment/linux
+
+### Output
+/home/junaid/assignment/linux:
+data
+
+/home/junaid/assignment/linux/data:
+archive  reports
+
+/home/junaid/assignment/linux/data/archive:
+
+/home/junaid/assignment/linux/data/reports:
+ 
+### Explain
+
+Mkdir -p create a directory while -p makes sure if a parent directory is missing it creates that too
+
+### Task 2
+
+
+report.txt is set to 640 so owner gets 6 [read and write] while Groups get 4 [Only read] and others get 0 means no access
+run.sh gets 754 means owner get All access while groups get 5 [read and execute] and other got reading access
+
+Screenshot in folder named Part2task2
+
+### Task 3
+
+junaid@junaid-Latitude-E5470:~/assignment/linux$ printf 'INFO start\nERROR disk full\nINFO user login\nWARN slow response\nERROR timeout\nINFO user logout\nERROR disk full\nINFO backup done\nWARN memory high\nERROR timeout\nINFO restart\nERROR disk full\n' > server.log
+junaid@junaid-Latitude-E5470:~/assignment/linux$ grep ERROR server.log | wc -l
+5
+junaid@junaid-Latitude-E5470:~/assignment/linux$ grep WARN server.log | wc -l
+2
+junaid@junaid-Latitude-E5470:~/assignment/linux$ grep ERROR server.log | grep disk
+ERROR disk full
+ERROR disk full
+ERROR disk full
+
+### Explain
+grep search for the value while wc means word count
+
+### Task 4 
+
+### Explain
+kill sends SIGTERM (15), which asks the process to stop. It can clean up first, so try this first.
+kill -9 sends SIGKILL, which the kernel enforces immediately. There's no cleanup, so use it only when a process won't stop.
+
+Screenshot in folder named part2task4
+
+### Task 5
+
+junaid@junaid-Latitude-E5470:~/assignment/linux$ whoami
+junaid
+junaid@junaid-Latitude-E5470:~/assignment/linux$ groups
+junaid adm cdrom sudo dip plugdev users lpadmin lxd
+junaid@junaid-Latitude-E5470:~/assignment/linux$ sudo apt update
+[sudo: authenticate] Password:           
+Get:1 http://security.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+Hit:2 http://pk.archive.ubuntu.com/ubuntu resolute InRelease                                         
+Hit:3 https://downloads.claude.ai/claude-desktop/apt/stable stable InRelease                         
+Get:4 https://dl.google.com/linux/chrome-stable/deb stable InRelease [2,548 B]                       
+Hit:5 http://pk.archive.ubuntu.com/ubuntu resolute-updates InRelease                        
+Get:6 https://dl.google.com/linux/chrome-stable/deb stable/main amd64 Packages [1,406 B]
+Hit:7 http://pk.archive.ubuntu.com/ubuntu resolute-backports InRelease          
+Get:8 http://security.ubuntu.com/ubuntu resolute-security/main amd64 Packages [764 kB]
+Get:9 http://security.ubuntu.com/ubuntu resolute-security/universe amd64 Packages [228 kB]
+Fetched 1,133 kB in 6s (184 kB/s)                                     
+
+### Explain
+
+sudo gives admin power to one command only, so mistakes do less damage, and its use is logged. As root, every command has full power.
+
+### Part 3
 
