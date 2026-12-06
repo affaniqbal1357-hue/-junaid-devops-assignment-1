@@ -216,3 +216,27 @@ Merge Type: Fast-forward Merge
 The merge was a fast-forward merge because no additional commits were made on the main branch after the feature branch was created. Git moved the main branch pointer forward without creating a separate merge commit.
 
 Screenshot of git log --oneline --graph in screenshots
+
+### Task 2
+
+Task 2: Creating and Resolving a Merge Conflict
+
+I created a file named greeting.txt on the main branch containing Hello from main and committed it.
+
+I created two separate branches, branch-a and branch-b. In branch-a, I changed the greeting to Hello from A, while in branch-b, I changed it to Hello from B. Both changes were committed independently.
+
+I merged branch-a into main successfully. However, when I merged branch-b into main, Git reported a merge conflict because both branches modified the same line differently.
+
+Explanation of Conflict Markers:
+
+<<<<<<< HEAD: Represents the beginning of the current branch's conflicting content.
+
+=======: Separates the current branch's content from the incoming branch's content.
+
+>>>>>>> branch-b: Represents the end of the incoming branch's conflicting content.
+
+Git could not resolve the conflict automatically because both branches modified the same line with different values, and Git could not determine which value should be retained.
+
+
+SCreenshots in the folder with part4task2 named.
+
