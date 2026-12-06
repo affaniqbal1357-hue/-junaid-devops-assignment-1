@@ -165,3 +165,39 @@ junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git commit -m "Add Part 2 Li
  3 files changed, 76 insertions(+)
  create mode 100644 screenshots/Part2task4.png
  create mode 100644 screenshots/part2task2.png
+
+
+### Task 3
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ echo "My answers for DevOps Assignment 1." >> README.md
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git status
+On branch main
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   README.md
+
+no changes added to commit (use "git add" and/or "git commit -a")
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git add README.md
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git status
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   README.md
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git commit -m "Add description to README"
+[main ebbea86] Add description to README
+ 1 file changed, 1 insertion(+)
+ 
+
+### Task 4 
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git remote -v
+origin	git@github.com:junaidfarooqghouri-ai/devops-assignment-1.git (fetch)
+origin	git@github.com:junaidfarooqghouri-ai/devops-assignment-1.git (push)
+
+junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git log --oneline
+457a2fc (HEAD -> main, origin/main) Add Part 3 Git answers
+ebbea86 Add description to README
+9a1acac Add Part 2 Linux answers and screenshots
+8be3dbf Set up repository and add Part 1 answers
