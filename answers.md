@@ -201,3 +201,18 @@ junaid@junaid-Latitude-E5470:~/devops-assignment-1$ git log --oneline
 ebbea86 Add description to README
 9a1acac Add Part 2 Linux answers and screenshots
 8be3dbf Set up repository and add Part 1 answers
+
+
+### Part 4
+
+### Task 1
+
+I created a new branch named add-notes from the main branch. I created a notes.md file and committed it. After that, I modified the file and made a second commit.
+
+I switched back to the main branch, merged the add-notes branch into it, and deleted the feature branch after the successful merge.
+
+Merge Type: Fast-forward Merge
+
+The merge was a fast-forward merge because no additional commits were made on the main branch after the feature branch was created. Git moved the main branch pointer forward without creating a separate merge commit.
+
+Screenshot of git log --oneline --graph in screenshots
