@@ -1,3 +1,0 @@
-- Automate repetitive build, testing, and deployment tasks using CI/CD pipelines.
-- Make small and frequent commits with meaningful commit messages.
-- Continuously monitor application performance and system logs to detect issues early.
